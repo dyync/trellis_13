@@ -8,7 +8,7 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 # Model configuration
-MODEL_NAME = "microsoft/trellis"
+MODEL_NAME = "microsoft/TRELLIS-image-large"
 DEFAULT_MAX_LENGTH = 512
 DEFAULT_TEMPERATURE = 0.7
 
